@@ -14,7 +14,5 @@ public class Foreach {
         for(double nota: notas){
             System.out.print(nota + " ");
         }
-
-
     }
 }
